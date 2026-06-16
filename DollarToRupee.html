@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dollar to Rupee Converter</title>
+</head>
+<body>
+    <h1>Dollar to Rupee Converter</h1>
+    <label for="dollars">Enter amount in USD:</label>
+    <input type="number" id="dollars">
+    <br><br>
+    <button onclick="convertToRupees()">Convert to INR</button>
+    <p id="result"></p>
+
+    <script>
+        function convertToRupees() {
+            var dollars = Number(document.getElementById("dollars").value);
+            var rupees = dollars * 96;
+            document.getElementById("result").innerHTML = "Amount in INR: " + rupees;
+        }
+    </script>
+</body>
+</html>

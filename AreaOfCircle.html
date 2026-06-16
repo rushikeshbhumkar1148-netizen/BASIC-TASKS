@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Area of Circle Calculator</title>
+</head>
+<body>
+    <h1>Area of Circle Calculator</h1>
+    <label for="radius">Enter radius of the circle:</label>
+    <input type="number" id="radius">
+    <br><br>
+    <button onclick="calculateArea()">Calculate Area</button>
+    <p id="result"></p>
+
+    <script>
+        function calculateArea() {
+            var radius = Number(document.getElementById("radius").value);
+            var area = 3.14 * radius * radius;
+            document.getElementById("result").innerHTML = "Area: " + area;
+        }
+    </script>
+</body>
+</html>

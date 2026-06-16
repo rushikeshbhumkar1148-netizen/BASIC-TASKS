@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Total and percentage of 3 subjects</title>
+</head>
+<body>
+
+    <label for="subject1">Enter marks of subject 1:</label>
+    <input type="number" id="subject1">
+    <br><br>
+    <label for="subject2">Enter marks of subject 2:</label>
+    <input type="number" id="subject2">
+    <br><br>
+    <label for="subject3">Enter marks of subject 3:</label>
+    <input type="number" id="subject3">
+    <br><br>
+    <button onclick="calculateTotalAndPercentage()">Calculate Total and Percentage</button>
+    <p id="result"></p>
+
+    <script>
+        function calculateTotalAndPercentage() {
+            var subject1 = Number(document.getElementById("subject1").value);
+            var subject2 = Number(document.getElementById("subject2").value);
+            var subject3 = Number(document.getElementById("subject3").value);
+            var total = subject1 + subject2 + subject3;
+            var percentage = (total / 300) * 100; 
+            document.getElementById("result").innerHTML = "Total: " + total + "<br>Percentage: " + percentage + "%";
+        }
+    </script>
+</body>
+</html>

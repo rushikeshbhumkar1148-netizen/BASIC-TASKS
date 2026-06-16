@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Net Salary Calculator</title>
+</head>
+<body>
+    <h1>Net Salary Calculator</h1>
+    <label for="basicSalary">Basic Salary:</label>
+    <input type="number" id="basicSalary">
+    <br><br>
+    <label for="allowance">Allowance:</label>
+    <input type="number" id="allowance">
+    <br><br>
+    <label for="deduction">Deduction:</label>
+    <input type="number" id="deduction">
+    <br><br>
+    <button onclick="calculateNetSalary()">Calculate Net Salary</button>
+    <p id="result"></p>
+
+    <script>
+        function calculateNetSalary() {
+            var basicSalary = Number(document.getElementById("basicSalary").value);
+            var allowance = Number(document.getElementById("allowance").value);
+            var deduction = Number(document.getElementById("deduction").value);
+            var netSalary = basicSalary + allowance - deduction;
+            document.getElementById("result").innerHTML = "Net Salary: " + netSalary;
+        }
+    </script>
+</body>
+</html>
